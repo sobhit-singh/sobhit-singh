@@ -1,8 +1,8 @@
 {
   "username": "sobhit-singh",
   "shortName": "SOBHIT",
-  "role": "Software engineer building AI agents & developer tools",
-  "location": "Bengaluru, India",
+  "role": "Associate Software Developer @ Advanze | AI Agents & Dev Tools | Duck Creek Policy & AppSec",
+  "location": "Bhubaneswar, India",
   "avatar": "profile/avatar.png",
   "accent": "red",
   "about": [
@@ -75,7 +75,7 @@
     {
       "label": "Instagram",
       "icon": "instagram",
-      "url": "https://instagram.com/sobhit-singh"
+      "url": "https://instagram.com/thatsobhit"
     },
     {
       "label": "GitHub",
@@ -85,12 +85,12 @@
     {
       "label": "LinkedIn",
       "icon": "linkedin",
-      "url": "https://linkedin.com/in/sobhit-singh"
+      "url": "https://www.linkedin.com/in/that-sobhit/"
     },
     {
       "label": "Email",
       "icon": "mail",
-      "url": "mailto:sobhit.singh@advanzetech.com"
+      "url": "mailto:singhsobhit8897@gmail.com"
     }
   ]
 }

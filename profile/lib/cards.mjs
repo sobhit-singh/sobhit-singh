@@ -131,9 +131,12 @@ export async function renderHeaderCard({ config, avatarPath, theme }) {
   }
 
   const role = config.role || '';
+  const roleLines = wrapText(role, 64, 2);
   const location = config.location || '';
   const handle = `@${config.username || ''}`;
-  const fontText = `${role}${location}${handle}`;
+  const fontText = `${roleLines.join(' ')}${location}${handle}`;
+  const locY = roleLines.length > 1 ? 336 : 314;
+  const handleY = roleLines.length > 1 ? 368 : 346;
 
   const extraCss = `
     ${squarePopCss('pPop')}
@@ -163,11 +166,16 @@ export async function renderHeaderCard({ config, avatarPath, theme }) {
     ${portraitRects}
     ${nameGrid}
     <g class="meta-line">
-      <text x="440" y="286" font-size="21" font-weight="700" fill="${theme.text}">${escapeXml(role)}</text>
-      <rect x="440" y="314" width="12" height="12" rx="2.5" fill="${theme.accent}"/>
-      <text x="462" y="325" font-size="15" font-weight="400" fill="${theme.secondary}">${escapeXml(location)}</text>
-      <rect x="440" y="346" width="150" height="28" rx="6" fill="${theme.squares[0]}" stroke="${theme.border}" stroke-width="1"/>
-      <text x="515" y="365" text-anchor="middle" font-size="13" font-weight="700" fill="${theme.accentBright}">${escapeXml(handle)}</text>
+      ${roleLines
+        .map(
+          (line, i) =>
+            `<text x="440" y="${282 + i * 26}" font-size="18.5" font-weight="700" fill="${theme.text}">${escapeXml(line)}</text>`
+        )
+        .join('')}
+      <rect x="440" y="${locY}" width="12" height="12" rx="2.5" fill="${theme.accent}"/>
+      <text x="462" y="${locY + 11}" font-size="15" font-weight="400" fill="${theme.secondary}">${escapeXml(location)}</text>
+      <rect x="440" y="${handleY}" width="150" height="28" rx="6" fill="${theme.squares[0]}" stroke="${theme.border}" stroke-width="1"/>
+      <text x="515" y="${handleY + 19}" text-anchor="middle" font-size="13" font-weight="700" fill="${theme.accentBright}">${escapeXml(handle)}</text>
     </g>
   `;
 
