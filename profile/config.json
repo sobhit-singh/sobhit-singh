@@ -1,0 +1,96 @@
+{
+  "username": "sobhit-singh",
+  "shortName": "SOBHIT",
+  "role": "Software engineer building AI agents & developer tools",
+  "location": "Bengaluru, India",
+  "avatar": "profile/avatar.png",
+  "accent": "red",
+  "about": [
+    {
+      "message": "feat: build terminal-native AI coding agents with MCP",
+      "date": "today"
+    },
+    {
+      "message": "learn: explore SVG CSS animations & AST code tooling in Go",
+      "date": "this week"
+    },
+    {
+      "message": "ship: release xmlx single-binary CLI & TUI toolkit",
+      "date": "last month"
+    },
+    {
+      "message": "init: start building open-source tools and web apps",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Go", "icon": "go" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css3" },
+    { "name": "GraphQL", "icon": "graphql" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    {
+      "name": "peen-swe",
+      "url": "https://github.com/sobhit-singh/peen-swe",
+      "description": "Compact terminal agent built to shape and refine code with native Bash & MCP.",
+      "language": "Python",
+      "tags": ["ai-agent", "cli", "mcp"]
+    },
+    {
+      "name": "xmlx",
+      "url": "https://github.com/sobhit-singh/xmlx",
+      "description": "Fast single-binary CLI & interactive TUI toolkit for XML query, diff, and transform.",
+      "language": "Go",
+      "tags": ["golang", "cli", "tui"]
+    },
+    {
+      "name": "task",
+      "url": "https://github.com/sobhit-singh/task",
+      "description": "Fast cross-platform build tool inspired by Make, designed for modern workflows.",
+      "language": "Go",
+      "tags": ["build-tool", "cli", "automation"]
+    },
+    {
+      "name": "activist",
+      "url": "https://github.com/sobhit-singh/activist",
+      "description": "An open-source activism platform built with modern TypeScript web tooling.",
+      "language": "TypeScript",
+      "tags": ["typescript", "open-source", "web"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://instagram.com/sobhit-singh"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/sobhit-singh"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/sobhit-singh"
+    },
+    {
+      "label": "Email",
+      "icon": "mail",
+      "url": "mailto:sobhit.singh@advanzetech.com"
+    }
+  ]
+}
